@@ -27,7 +27,7 @@
   },
   "dependencies": {
     "drizzle-orm": "^0.37.0",
-    "inngest": "^3.27.4",
+    "inngest": "^3.54.0",
     "zod": "^3.23.8"
   }
 }
