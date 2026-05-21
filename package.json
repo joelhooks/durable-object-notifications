@@ -26,7 +26,7 @@
     "wrangler": "^3.60.3"
   },
   "dependencies": {
-    "drizzle-orm": "^0.37.0",
+    "drizzle-orm": "^0.45.2",
     "inngest": "^3.27.4",
     "zod": "^3.23.8"
   }
